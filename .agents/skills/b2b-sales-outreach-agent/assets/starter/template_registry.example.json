@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "default_template": {
+    "id": "generic",
+    "approved": false,
+    "subject": "An idea for {{COMPANY_NAME}}",
+    "file": "templates/generic.html",
+    "variables": {
+      "PREHEADER": "A concise idea for your team.",
+      "CTA": "Simply reply YES"
+    }
+  },
+  "specializations": [],
+  "groups": {
+    "Segment A": {"approved": false},
+    "Segment B": {"approved": false}
+  }
+}

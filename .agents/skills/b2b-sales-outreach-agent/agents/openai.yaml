@@ -1,0 +1,4 @@
+interface:
+  display_name: "B2B Sales Outreach Agent"
+  short_description: "Automate B2B lead generation and cold email"
+  default_prompt: "Use $b2b-sales-outreach-agent to prepare a dry-run B2B sales prospecting and personalized cold email campaign."

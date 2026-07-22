@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "organization": {
+    "id": "example-org",
+    "timezone": "UTC"
+  },
+  "policy": {
+    "total": 2,
+    "segments": {
+      "Segment A": 1,
+      "Segment B": 1
+    },
+    "required_field_keys": [
+      "name", "tags", "segment", "category", "subcategory", "country", "website",
+      "entity_evidence", "public_contact", "contact_type", "evidence_1", "evidence_2",
+      "first_seen", "last_verified", "independence_score", "market_score",
+      "reachability_score", "activity_score", "total_score", "priority",
+      "followup_status", "dedupe_key", "batch"
+    ],
+    "nonempty_field_keys": [
+      "name", "segment", "country", "website", "entity_evidence", "public_contact",
+      "contact_type", "evidence_1", "evidence_2", "first_seen", "last_verified",
+      "followup_status", "dedupe_key", "batch"
+    ],
+    "forbidden_fields": ["Private Contact", "Personal Email"],
+    "require_public_email": true,
+    "email_contact_type": "Email",
+    "blocked_email_locals": ["noreply", "no-reply", "donotreply", "do-not-reply"],
+    "minimum_evidence_links": 2,
+    "contacted_status": "Contacted",
+    "scoring": {
+      "dimensions": ["independence_score", "market_score", "reachability_score", "activity_score"],
+      "priority_thresholds": {"A": 17, "B": 13}
+    }
+  },
+  "fields": {
+    "name": "Company Name",
+    "tags": "Tags",
+    "segment": "Segment",
+    "category": "Category",
+    "subcategory": "Subcategory",
+    "country": "Country",
+    "website": "Website",
+    "entity_evidence": "Entity Evidence",
+    "public_contact": "Public Contact",
+    "contact_type": "Contact Type",
+    "evidence_1": "Evidence 1",
+    "evidence_2": "Evidence 2",
+    "first_seen": "First Seen",
+    "last_verified": "Last Verified",
+    "independence_score": "Independence Score",
+    "market_score": "Market Score",
+    "reachability_score": "Reachability Score",
+    "activity_score": "Activity Score",
+    "total_score": "Total Score",
+    "priority": "Priority",
+    "followup_status": "Follow-up Status",
+    "dedupe_key": "Dedupe Key",
+    "batch": "Batch"
+  },
+  "templates": {
+    "registry": "template_registry.example.json"
+  }
+}

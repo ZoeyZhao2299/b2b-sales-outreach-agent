@@ -1,0 +1,23 @@
+{
+  "fields": [
+    "Company Name", "Tags", "Segment", "Category", "Subcategory", "Country", "Website",
+    "Entity Evidence", "Public Contact", "Contact Type", "Evidence 1", "Evidence 2",
+    "First Seen", "Last Verified", "Independence Score", "Market Score",
+    "Reachability Score", "Activity Score", "Total Score", "Priority",
+    "Follow-up Status", "Dedupe Key", "Batch"
+  ],
+  "rows": [
+    [
+      "Example Alpha", ["Example Tag"], "Segment A", "Example Category", "Example Subcategory",
+      "Example Country", "https://alpha.example", "Public entity and product evidence.",
+      "hello@alpha.example", ["Email"], "https://alpha.example/about", "https://alpha.example/contact",
+      "2099-01-01", "2099-01-01", 5, 4, 5, 4, 18, "A", "Ready", "alpha.example", "example-batch"
+    ],
+    [
+      "Example Beta", ["Example Tag"], "Segment B", "Example Category", "Example Subcategory",
+      "Example Country", "https://beta.example", "Public entity and product evidence.",
+      "hello@beta.example", ["Email"], "https://beta.example/about", "https://beta.example/contact",
+      "2099-01-01", "2099-01-01", 4, 4, 4, 4, 16, "B", "Ready", "beta.example", "example-batch"
+    ]
+  ]
+}
